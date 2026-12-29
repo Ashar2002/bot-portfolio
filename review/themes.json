@@ -1,0 +1,32 @@
+{
+  "graphite-sapphire": {
+    "label": "Graphite / Sapphire",
+    "background": "#10131C",
+    "surface": "#191F2C",
+    "text": "#E8EDF6",
+    "muted": "#A8B3C7",
+    "accent": "#7DA6FF",
+    "accentSecondary": "#CEAD78",
+    "onAccent": "#0C1422"
+  },
+  "midnight-ice": {
+    "label": "Midnight / Ice",
+    "background": "#0A1422",
+    "surface": "#122337",
+    "text": "#ECF6FC",
+    "muted": "#A5BDCF",
+    "accent": "#68D6E8",
+    "accentSecondary": "#BBCBDD",
+    "onAccent": "#081522"
+  },
+  "charcoal-emerald": {
+    "label": "Charcoal / Emerald",
+    "background": "#141B18",
+    "surface": "#1D2924",
+    "text": "#F3F1E8",
+    "muted": "#B1C4B9",
+    "accent": "#82D5AA",
+    "accentSecondary": "#D6BB90",
+    "onAccent": "#102219"
+  }
+}

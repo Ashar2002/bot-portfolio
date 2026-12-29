@@ -1,6 +1,7 @@
 import {cpSync,readFileSync,writeFileSync,existsSync,mkdirSync,lstatSync} from 'node:fs'
 import {parse,serialize} from 'parse5'
 import {routes} from '../src/reference.ts'
+import {guidePage,writeGuide} from './guide.mjs'
 import {data,cases,home,work,serviceCopy,about,contact,jobLine,command} from './personal-copy.mjs'
 
 const base='dist/',out='.local-public/'
@@ -130,7 +131,7 @@ function convert(route,html){
  if(route==='/'){
  if(nodes.length!==337)throw Error('Home structure changed')
  home(set,sequence,attribute)
- routeLink(78,'/work/');routeLink(129,'/about/');routeLink(258,'/contact/')
+ routeLink(78,'/work/');routeLink(258,'/contact/')
  }else if(route==='/work/'){
  if(nodes.length!==158)throw Error('Work structure changed')
  work(set,sequence,link);routeLink(128,'/contact/')
@@ -153,6 +154,7 @@ function convert(route,html){
  if(attr(n,'content')?.match(/adamperlis|Adam Perlis/i))put(n,'content','')
  })
  }
+ guidePage(route,elements,attr,put)
  return serialize(doc).replace('</head>','<link rel="stylesheet" href="/colors.css"><script src="/colors.js"></script></head>')
 }
 const pages=new Map()
@@ -161,6 +163,7 @@ for(const path of routes()){
  pages.set(key,convert(path?'/'+path+'/':'/',readFileSync(base+key,'utf8')))
 }
 cpSync(base,out,{recursive:true,filter:path=>!pages.has(path.replaceAll('\\','/').replace(/^dist\//,''))})
+writeGuide(out)
 for(const [key,html] of pages)writeFileSync(out+key,html)
 const colors=themes.options.map(t=>'html[data-palette="'+t.id+'"]{--color-canvas:'+t.background+';--color-wash:'+t.surface+';--color-chip:'+t.surface+';--color-ink:'+t.text+';--color-muted:'+t.muted+';--color-faint:'+t.muted+';--color-rule:color-mix(in srgb,'+t.muted+' 22%,transparent);--color-glass:'+t.accent+';--color-sun:'+t.accentSecondary+';--color-lilac:'+t.surface+';--color-lilac-ink:'+t.accent+';--personal-accent:'+t.accent+'}').join('\n')
 writeFileSync(out+'colors.css',colors+'\n'+readFileSync('scripts/colors.css','utf8'))

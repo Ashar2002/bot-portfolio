@@ -18,6 +18,10 @@ export const featured=[...cases.values()].slice(0,10)
 const tech=skills.flatMap(s=>s.items)
 export const jobLine=j=>j.role+' · '+j.from.slice(0,4)+' – '+(j.to?.slice(0,4)??'Present')
 const process=sections['home.engineering']
+export const dialogue=JSON.parse(readFileSync('review/dialogue.json','utf8'))
+const cues=JSON.parse(readFileSync('scripts/guide.json','utf8'))
+export const guide={...cues,skills:Object.fromEntries(Object.entries(cues.skills).map(([name,slot])=>[name,dialogue[slot]]))}
+const groups=JSON.parse(readFileSync('review/portfolio.json','utf8')).skills
 const roleDate=j=>j.from.slice(0,4)+' – '+(j.to?.slice(0,4)??'Present')
 export const contact=sections['contact.hero']
 export const command='npx start @asharrashid'
@@ -29,7 +33,7 @@ export function home(set,sequence,attr){
  78:p.experience+' in software',79:'Explore my work',82:'Years in software',84:'Case studies',86:'Engineering roles',88:'Skill groups',
  104:'Selected projects',105:featured[0].short,106:'Building',107:featured[0].shortDescription,
  120:p.bio,121:p.currentRole+'.',122:p.availability+' ',124:p.positioning,
- 125:process.title,126:process.title,127:process.text[0],128:'Explore my work.',129:'How I approach engineering',130:p.positioning,
+ 125:guide.bio.join(' '),126:guide.bio[0],127:guide.bio[1],128:guide.bio[2],129:'Read Ashar’s résumé',130:'Senior Software Engineer · PDF',
  197:'Technologies I work with',198:skills[0].title,221:'Tools and technologies',237:'Experience',257:p.availability,258:'Get in touch ↗',
  275:'Explore my portfolio.',276:'Projects, technical skills, services and experience.',278:'· 10 case studies',279:sections['home.work'].title,
  286:'· Reference library',287:'Tools and technical references from the original collection.',293:'· Engineering services',294:sections['engineering.services'].text[0],
@@ -39,7 +43,7 @@ export function home(set,sequence,attr){
  attr(i,'data-count',String(v));attr(i,'data-prefix','');set({[i]:String(v).padStart(i===83?1:2,'0')+(i===83?'+':'')})
  }
  sequence(110,featured.map(x=>x.name+' · '+x.label))
- const dial=skills.flatMap(s=>s.items.slice(0,2).map(item=>[item,s.title])).slice(0,10)
+ const dial=Object.keys(guide.skills).map(skill=>[skill,groups.find(g=>g.items.includes(skill)).name])
  dial.forEach(([name,group],i)=>{set({[176+i]:name,[199+i]:name});attr(199+i,'data-detail',group)})
  jobs.forEach((job,i)=>{
  sequence(238+2*i,[job.summary,job.company+' · '+jobLine(job)])

@@ -1,0 +1,118 @@
+{
+  "robots": "noindex,nofollow,noarchive",
+  "canonical": null,
+  "socialImage": null,
+  "author": "Ashar Rashid",
+  "pages": {
+    "/": {
+      "title": "Ashar Rashid | Senior Software Engineer",
+      "description": "Ashar Rashid is a Senior Software Engineer in Karachi. Explore his work on React interfaces, backend services and multi-tenant SaaS products.",
+      "referenceOnly": false
+    },
+    "/about/": {
+      "title": "About Ashar Rashid",
+      "description": "Follow Ashar’s path from responsive websites to full-stack SaaS engineering, including roles at Techigator, Internative Labs, Zenyst and WeUno.",
+      "referenceOnly": false
+    },
+    "/work/": {
+      "title": "Software case studies | Ashar Rashid",
+      "description": "Read ten project notes on learning portals, music rights, assessments and other web applications. Each covers a user problem and an implementation decision.",
+      "referenceOnly": false
+    },
+    "/services/": {
+      "title": "Engineering services | Ashar Rashid",
+      "description": "Explore support for React applications, SaaS architecture, API integration, frontend performance and deployment preparation.",
+      "referenceOnly": false
+    },
+    "/contact/": {
+      "title": "Contact Ashar Rashid",
+      "description": "Contact Ashar Rashid on LinkedIn about remote roles and consulting.",
+      "referenceOnly": false
+    },
+    "/how-i-built-this/": {
+      "title": "Portfolio reference | Making of the site",
+      "description": "A reference article on the original portfolio and its interactive elements.",
+      "referenceOnly": true
+    },
+    "/how-i-built-gaia/": {
+      "title": "Product development reference",
+      "description": "A development article from the source portfolio, preserved for private study.",
+      "referenceOnly": true
+    },
+    "/my-process/": {
+      "title": "Reference article | Development process",
+      "description": "The original author describes a development workflow in this private reference article.",
+      "referenceOnly": true
+    },
+    "/resources/": {
+      "title": "Reference collection | Tools and resources",
+      "description": "Technical resources from the original site, retained for private review.",
+      "referenceOnly": true
+    },
+    "/privacy/": {
+      "title": "Privacy information | Local preview",
+      "description": "This private preview disables contact submissions. A publication notice requires a separate review.",
+      "referenceOnly": true
+    },
+    "/playground/": {
+      "title": "Interactive reference studies",
+      "description": "Seven interactive examples from the reference site, kept here for private review.",
+      "referenceOnly": true
+    },
+    "/work/home-security/": {
+      "title": "Case study pending | Ashar Rashid",
+      "description": "This space is reserved for a project pending review.",
+      "referenceOnly": false
+    },
+    "/work/walkie/": {
+      "title": "Learning portals | Ashar Rashid",
+      "description": "See how a learning portal selects branding and roles from its domain.",
+      "referenceOnly": false
+    },
+    "/work/gaia/": {
+      "title": "Music rights workspace | Ashar Rashid",
+      "description": "Explore a catalog that connects songs to writers, publishers and rights.",
+      "referenceOnly": false
+    },
+    "/work/b150/": {
+      "title": "Live simulation | Ashar Rashid",
+      "description": "See how a simulation pairs recorded speech with a live transcript.",
+      "referenceOnly": false
+    },
+    "/work/openats/": {
+      "title": "Assessment portal | Ashar Rashid",
+      "description": "Explore candidate intake, assessment screens and live import progress.",
+      "referenceOnly": false
+    },
+    "/work/transistor/": {
+      "title": "Creator platform | Ashar Rashid",
+      "description": "Explore a proposed service design for member and administrator workflows.",
+      "referenceOnly": false
+    },
+    "/work/camcorder/": {
+      "title": "Certificate editor | Ashar Rashid",
+      "description": "Position certificate fields with the mouse or keyboard in a React editor.",
+      "referenceOnly": false
+    },
+    "/work/clicker/": {
+      "title": "Story publishing | Ashar Rashid",
+      "description": "Follow a chapter from a validated draft to a reader’s screen.",
+      "referenceOnly": false
+    },
+    "/work/titan/": {
+      "title": "Venue booking | Ashar Rashid",
+      "description": "Review venue options, times and prices.",
+      "referenceOnly": false
+    },
+    "/work/zine/": {
+      "title": "Guided activities | Ashar Rashid",
+      "description": "Explore an activity flow with recorded answers and returned transcripts.",
+      "referenceOnly": false
+    },
+    "/work/open-tributary/": {
+      "title": "PDF workspace | Ashar Rashid",
+      "description": "See how a PDF reader connects extracted text to saved conversations.",
+      "referenceOnly": false
+    }
+  }
+}
