@@ -1,0 +1,1204 @@
+{
+  "profile": {
+    "name": "Ashar Rashid",
+    "role": "Senior Software Engineer",
+    "headline": "I build software that holds up.",
+    "subheadline": "From responsive interfaces to distributed systems, I bring products across the full stack.",
+    "bio": "I'm Ashar, a Senior Software Engineer based in Karachi, Pakistan. I build production web applications and SaaS platforms, with a strong foundation in frontend engineering and hands-on experience in backend architecture, microservices, multi-tenancy and cloud delivery.",
+    "experience": "5+ years",
+    "currentRole": "Senior Software Engineer at WeUno",
+    "location": "Karachi, Pakistan",
+    "positioning": "Frontend depth. Full-stack ownership. Architecture with purpose.",
+    "availability": "Open to remote roles and selected consulting opportunities.",
+    "linkedin": "https://www.linkedin.com/in/ashar-rashid/",
+    "github": null,
+    "resume": null
+  },
+  "pages": {
+    "/": {
+      "title": "Senior Software Engineer | Ashar Rashid",
+      "description": "Ashar Rashid builds production web applications, multi-tenant SaaS and distributed systems.",
+      "sections": [
+        "home.hero",
+        "home.work",
+        "home.engineering",
+        "home.experience",
+        "home.contact"
+      ]
+    },
+    "/work/": {
+      "title": "Selected work | Ashar Rashid",
+      "description": "Explore Ashar's software engineering case studies and technical project experience.",
+      "sections": [
+        "work.hero",
+        "work.projects"
+      ]
+    },
+    "/engineering/": {
+      "title": "Engineering approach | Ashar Rashid",
+      "description": "Frontend, backend, architecture, delivery and testing.",
+      "sections": [
+        "engineering.hero",
+        "engineering.frontend",
+        "engineering.backend",
+        "engineering.delivery",
+        "engineering.quality",
+        "engineering.services"
+      ]
+    },
+    "/about/": {
+      "title": "About | Ashar Rashid",
+      "description": "Meet Ashar Rashid, Senior Software Engineer based in Karachi.",
+      "sections": [
+        "about.hero",
+        "about.career",
+        "about.toolkit",
+        "about.outlook"
+      ]
+    },
+    "/lab/": {
+      "title": "Engineering lab | Ashar Rashid",
+      "description": "Original experiments in frontend motion, real-time interfaces and developer tooling.",
+      "sections": [
+        "lab.hero",
+        "lab.upcoming"
+      ]
+    },
+    "/contact/": {
+      "title": "Contact | Ashar Rashid",
+      "description": "Connect with Ashar about software engineering roles and project work.",
+      "sections": [
+        "contact.hero",
+        "contact.options",
+        "contact.availability"
+      ]
+    },
+    "/privacy/": {
+      "title": "Privacy | Ashar Rashid",
+      "description": "Privacy information for the portfolio.",
+      "sections": [
+        "privacy.draft"
+      ]
+    },
+    "/404/": {
+      "title": "Page not found | Ashar Rashid",
+      "description": "The requested page could not be located.",
+      "sections": [
+        "error.notfound"
+      ]
+    },
+    "/work/creator-platform/": {
+      "title": "Private creator platform | Ashar Rashid",
+      "description": "A distributed creator-platform architecture designed around identity and private communication.",
+      "sections": [
+        "project.creator-platform.overview",
+        "project.creator-platform.problem",
+        "project.creator-platform.solution",
+        "project.creator-platform.chapters",
+        "project.creator-platform.demo"
+      ]
+    },
+    "/work/learning-saas/": {
+      "title": "Multi-tenant learning SaaS | Ashar Rashid",
+      "description": "A multi-tenant learning and engagement platform with distinct administration and member experiences.",
+      "sections": [
+        "project.learning-saas.overview",
+        "project.learning-saas.problem",
+        "project.learning-saas.solution",
+        "project.learning-saas.chapters",
+        "project.learning-saas.demo"
+      ]
+    },
+    "/work/music-operations/": {
+      "title": "Rights and collaboration workspace | Ashar Rashid",
+      "description": "A music-operations application combining catalog, collaboration and rights workflows.",
+      "sections": [
+        "project.music-operations.overview",
+        "project.music-operations.problem",
+        "project.music-operations.solution",
+        "project.music-operations.chapters",
+        "project.music-operations.demo"
+      ]
+    },
+    "/work/simulation-frontend/": {
+      "title": "Interactive simulation client | Ashar Rashid",
+      "description": "A conversation-driven simulation interface with a streamed character and live transcript updates.",
+      "sections": [
+        "project.simulation-frontend.overview",
+        "project.simulation-frontend.problem",
+        "project.simulation-frontend.solution",
+        "project.simulation-frontend.chapters",
+        "project.simulation-frontend.demo"
+      ]
+    },
+    "/work/assessment-platform/": {
+      "title": "Multi-role assessment platform | Ashar Rashid",
+      "description": "An assessment application with candidate, client administration and platform-level experiences.",
+      "sections": [
+        "project.assessment-platform.overview",
+        "project.assessment-platform.problem",
+        "project.assessment-platform.solution",
+        "project.assessment-platform.chapters",
+        "project.assessment-platform.demo"
+      ]
+    },
+    "/work/template-designer/": {
+      "title": "Visual certificate designer | Ashar Rashid",
+      "description": "A visual template editor for positioning and configuring certificate fields.",
+      "sections": [
+        "project.template-designer.overview",
+        "project.template-designer.problem",
+        "project.template-designer.solution",
+        "project.template-designer.chapters",
+        "project.template-designer.demo"
+      ]
+    },
+    "/work/publishing-platform/": {
+      "title": "Creator publishing platform | Ashar Rashid",
+      "description": "A digital publishing and reading interface for serialized stories and paid content.",
+      "sections": [
+        "project.publishing-platform.overview",
+        "project.publishing-platform.problem",
+        "project.publishing-platform.solution",
+        "project.publishing-platform.chapters",
+        "project.publishing-platform.demo"
+      ]
+    },
+    "/work/venue-booking/": {
+      "title": "Events and reservation experience | Ashar Rashid",
+      "description": "A visitor-facing experience for events, dining, venue discovery and reservations.",
+      "sections": [
+        "project.venue-booking.overview",
+        "project.venue-booking.problem",
+        "project.venue-booking.solution",
+        "project.venue-booking.chapters",
+        "project.venue-booking.demo"
+      ]
+    },
+    "/work/guided-development/": {
+      "title": "Guided personal development app | Ashar Rashid",
+      "description": "A guided assessment experience with end-user journeys and a companion administration console.",
+      "sections": [
+        "project.guided-development.overview",
+        "project.guided-development.problem",
+        "project.guided-development.solution",
+        "project.guided-development.chapters",
+        "project.guided-development.demo"
+      ]
+    },
+    "/work/document-ai/": {
+      "title": "Conversational document workspace | Ashar Rashid",
+      "description": "A conversational workspace for organizing chats and interacting with document content.",
+      "sections": [
+        "project.document-ai.overview",
+        "project.document-ai.problem",
+        "project.document-ai.solution",
+        "project.document-ai.chapters",
+        "project.document-ai.demo"
+      ]
+    }
+  },
+  "sections": {
+    "home.hero": {
+      "title": "I build software that holds up.",
+      "text": [
+        "From responsive interfaces to distributed systems, I bring products across the full stack.",
+        "Senior Software Engineer · Karachi, Pakistan"
+      ],
+      "cta": [
+        {
+          "label": "Explore my work",
+          "href": "/work/"
+        },
+        {
+          "label": "Get in touch",
+          "href": "/contact/"
+        }
+      ]
+    },
+    "home.work": {
+      "title": "The work behind the interface.",
+      "text": [
+        "A selection of product and engineering work: complex workflows, reusable interfaces and systems designed around real requirements."
+      ],
+      "cta": [
+        {
+          "label": "View engineering case studies",
+          "href": "/work/"
+        }
+      ]
+    },
+    "home.engineering": {
+      "title": "Built with the whole system in mind.",
+      "text": [
+        "I think beyond the screen: data flow, service boundaries, authorization, testability and how a product gets into production."
+      ],
+      "cta": [
+        {
+          "label": "Explore my approach",
+          "href": "/engineering/"
+        }
+      ]
+    },
+    "home.experience": {
+      "title": "Engineering across the stack.",
+      "text": [
+        "From web interfaces to backend services and deployment, my work connects the parts that make a product reliable."
+      ]
+    },
+    "home.contact": {
+      "title": "Let's build something worthwhile.",
+      "text": [
+        "Whether you're hiring a senior engineer or looking for someone to help deliver a product, I'd like to hear what you're working on."
+      ],
+      "cta": [
+        {
+          "label": "Start a conversation",
+          "href": "/contact/"
+        }
+      ]
+    },
+    "work.hero": {
+      "title": "Work with depth.",
+      "text": [
+        "An engineering portfolio covering multi-tenant SaaS, data-heavy applications, interactive tools and real-time product experiences."
+      ]
+    },
+    "work.projects": {
+      "title": "Selected case studies",
+      "text": [
+        "Open a case study to see the problem, implementation decisions, technical boundaries and demonstration plan."
+      ]
+    },
+    "engineering.hero": {
+      "title": "Good software is more than a good interface.",
+      "text": [
+        "I approach the product as a connected system: thoughtful interaction, predictable services and maintainable delivery."
+      ]
+    },
+    "engineering.frontend": {
+      "title": "Make complexity usable.",
+      "text": [
+        "I build responsive interfaces around domain workflows, typed components and consistent data access. Good interactions should make a complex system feel straightforward."
+      ]
+    },
+    "engineering.backend": {
+      "title": "Design for change.",
+      "text": [
+        "I separate responsibilities, establish API contracts and design data flows with tenancy, authorization and failure handling in mind."
+      ]
+    },
+    "engineering.delivery": {
+      "title": "Make delivery repeatable.",
+      "text": [
+        "I work with Docker, AWS and Terraform to prepare and deploy containerized applications and keep release workflows understandable."
+      ]
+    },
+    "engineering.quality": {
+      "title": "Reliability is part of the feature.",
+      "text": [
+        "Performance, validation, appropriate automated tests and clear error states belong in the implementation, not in a final cleanup pass."
+      ]
+    },
+    "engineering.services": {
+      "title": "How I can help.",
+      "text": [
+        "Product development, SaaS architecture and cloud delivery. Choose the scope that matches your challenge."
+      ]
+    },
+    "about.hero": {
+      "title": "Hi, I'm Ashar.",
+      "text": [
+        "I'm Ashar, a Senior Software Engineer based in Karachi, Pakistan. I build production web applications and SaaS platforms, with a strong foundation in frontend engineering and hands-on experience in backend architecture, microservices, multi-tenancy and cloud delivery."
+      ]
+    },
+    "about.career": {
+      "title": "My engineering journey.",
+      "text": [
+        "I started with frontend development and expanded into product engineering, backend systems, and cloud delivery. Each role broadened the kind of problems I could own."
+      ]
+    },
+    "about.toolkit": {
+      "title": "The tools I build with.",
+      "text": [
+        "My toolkit changes with the problem. I value clear boundaries, strong typing and tools that make the next change easier."
+      ]
+    },
+    "about.outlook": {
+      "title": "Always building, always refining.",
+      "text": [
+        "I enjoy the space where engineering meets product thinking: understanding a problem, designing a system and making it work in a real interface."
+      ]
+    },
+    "lab.hero": {
+      "title": "A place to experiment.",
+      "text": [
+        "An evolving space for original technical experiments, interaction prototypes and software engineering notes."
+      ]
+    },
+    "lab.upcoming": {
+      "title": "More experiments are on the way.",
+      "text": [
+        "New demos will appear here when they're ready to be explored. No unfinished experiment is presented as a shipped product."
+      ]
+    },
+    "contact.hero": {
+      "title": "Tell me what you're building.",
+      "text": [
+        "Looking for a senior engineer, a reliable technical partner, or someone to help turn an idea into a working product? Let's talk."
+      ]
+    },
+    "contact.options": {
+      "title": "Get in touch.",
+      "text": [
+        "Share the problem, the current stage of your project and what you'd like to accomplish."
+      ],
+      "cta": [
+        {
+          "label": "Connect on LinkedIn",
+          "href": "https://www.linkedin.com/in/ashar-rashid/"
+        }
+      ]
+    },
+    "contact.availability": {
+      "title": "Open to the right opportunity.",
+      "text": [
+        "Interested in remote engineering roles and relevant project or consulting work. Availability can be confirmed when we connect."
+      ]
+    },
+    "privacy.draft": {
+      "title": "Privacy",
+      "text": [
+        "This page is a placeholder pending review of the final hosting, media, contact and analytics implementation. Do not publish this draft as a privacy policy."
+      ]
+    },
+    "error.notfound": {
+      "title": "This page took a different path.",
+      "text": [
+        "The page you're looking for isn't available. Return to the portfolio or browse selected work."
+      ],
+      "cta": [
+        {
+          "label": "Back home",
+          "href": "/"
+        }
+      ]
+    },
+    "project.creator-platform.overview": {
+      "title": "Private creator platform",
+      "text": [
+        "A distributed creator-platform architecture designed around identity and private communication."
+      ]
+    },
+    "project.creator-platform.problem": {
+      "title": "The problem",
+      "text": [
+        "Design a system that separates responsibilities across identity, content, engagement, search and storage rather than concentrating them in one application."
+      ]
+    },
+    "project.creator-platform.solution": {
+      "title": "The approach",
+      "text": [
+        "The documented design uses service boundaries, TCP communication and separate member and administrative interfaces. Security and privacy goals are under development; do not imply independent audit or verified production encryption."
+      ]
+    },
+    "project.creator-platform.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Service boundaries — Separate domain responsibilities and their communication contracts.",
+        "Two product surfaces — Member experience and platform administration address distinct roles.",
+        "Privacy architecture — Identity, communication and storage are architectural priorities. Cryptographic claims require validation."
+      ]
+    },
+    "project.creator-platform.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.learning-saas.overview": {
+      "title": "Multi-tenant learning SaaS",
+      "text": [
+        "A multi-tenant learning and engagement platform with distinct administration and member experiences."
+      ]
+    },
+    "project.learning-saas.problem": {
+      "title": "The problem",
+      "text": [
+        "Support multiple branded portals without maintaining separate frontend codebases for each client."
+      ]
+    },
+    "project.learning-saas.solution": {
+      "title": "The approach",
+      "text": [
+        "Build a platform administration surface and a host-aware portal experience, with tenant-specific branding, domain configuration and permission-driven interfaces."
+      ]
+    },
+    "project.learning-saas.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Tenant-aware interfaces — Resolve portal context from the host and apply portal-specific theme and request context.",
+        "Platform administration — Manage portal provisioning, domains, configuration, roles and permissions.",
+        "Member and admin workflows — Support learning content, assessments, engagement and reporting across distinct roles."
+      ]
+    },
+    "project.learning-saas.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.music-operations.overview": {
+      "title": "Rights and collaboration workspace",
+      "text": [
+        "A music-operations application combining catalog, collaboration and rights workflows."
+      ]
+    },
+    "project.music-operations.problem": {
+      "title": "The problem",
+      "text": [
+        "Help teams coordinate complex catalog records, creative projects and rights-related operations."
+      ]
+    },
+    "project.music-operations.solution": {
+      "title": "The approach",
+      "text": [
+        "Deliver interconnected management screens, normalized ownership inputs, role-aware flows and a substantial automated test surface."
+      ]
+    },
+    "project.music-operations.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Structured catalog — Organize works, creators, publishers and ownership relationships.",
+        "Project workflows — Coordinate collaborators, deliverables, reviews and approvals.",
+        "Engineering quality — The reviewed code includes automated test assets and role-specific browser test projects. Execution and coverage are not verified."
+      ]
+    },
+    "project.music-operations.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.simulation-frontend.overview": {
+      "title": "Interactive simulation client",
+      "text": [
+        "A conversation-driven simulation interface with a streamed character and live transcript updates."
+      ]
+    },
+    "project.simulation-frontend.problem": {
+      "title": "The problem",
+      "text": [
+        "Create an interactive experience that combines structured scenarios with speech and an ongoing transcript."
+      ]
+    },
+    "project.simulation-frontend.solution": {
+      "title": "The approach",
+      "text": [
+        "Connect scenario-specific UI, voice capture, streamed media and authenticated WebSocket transcription events."
+      ]
+    },
+    "project.simulation-frontend.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Scenario experiences — Support multiple simulation types through a common interaction architecture.",
+        "Real-time transcription — Capture audio chunks and present updates from an authenticated socket connection.",
+        "Interactive interface — Coordinate video, controls and transcript state throughout an activity."
+      ]
+    },
+    "project.simulation-frontend.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.assessment-platform.overview": {
+      "title": "Multi-role assessment platform",
+      "text": [
+        "An assessment application with candidate, client administration and platform-level experiences."
+      ]
+    },
+    "project.assessment-platform.problem": {
+      "title": "The problem",
+      "text": [
+        "Support assessment workflows and candidate intake at different administrative and user levels."
+      ]
+    },
+    "project.assessment-platform.solution": {
+      "title": "The approach",
+      "text": [
+        "Implement distinct role-based views, multiple assessment types, live intake feedback and localized interfaces."
+      ]
+    },
+    "project.assessment-platform.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Assessment flows — Build type-specific inputs, pagination, practice and reporting interfaces.",
+        "Candidate operations — Manage candidate groups, project setup and intake with administrative tools.",
+        "Live updates — Reflect import progress through authenticated socket events."
+      ]
+    },
+    "project.assessment-platform.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.template-designer.overview": {
+      "title": "Visual certificate designer",
+      "text": [
+        "A visual template editor for positioning and configuring certificate fields."
+      ]
+    },
+    "project.template-designer.problem": {
+      "title": "The problem",
+      "text": [
+        "Allow users to compose reusable certificate designs without editing static documents manually."
+      ]
+    },
+    "project.template-designer.solution": {
+      "title": "The approach",
+      "text": [
+        "Use draggable canvas elements, editable attributes, paper controls, zoom and bounded keyboard positioning."
+      ]
+    },
+    "project.template-designer.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Interactive canvas — Position and select fields with pointer or keyboard controls.",
+        "Reusable template data — Manage configurable fields and visual properties.",
+        "Administrative workflows — Provide surrounding client, template and settings screens."
+      ]
+    },
+    "project.template-designer.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.publishing-platform.overview": {
+      "title": "Creator publishing platform",
+      "text": [
+        "A digital publishing and reading interface for serialized stories and paid content."
+      ]
+    },
+    "project.publishing-platform.problem": {
+      "title": "The problem",
+      "text": [
+        "Give creators and readers distinct experiences for drafting, publishing, discovery and access."
+      ]
+    },
+    "project.publishing-platform.solution": {
+      "title": "The approach",
+      "text": [
+        "Implement typed content structures, chapter ordering, publishing validation and checkout initiation."
+      ]
+    },
+    "project.publishing-platform.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Publishing workflow — Compose chapters and multimedia content with structured validation.",
+        "Reader experience — Navigate stories and gated content through dedicated reading interfaces.",
+        "Checkout integration — Support subscriptions and single-purchase checkout initiation; do not claim payment settlement."
+      ]
+    },
+    "project.publishing-platform.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.venue-booking.overview": {
+      "title": "Events and reservation experience",
+      "text": [
+        "A visitor-facing experience for events, dining, venue discovery and reservations."
+      ]
+    },
+    "project.venue-booking.problem": {
+      "title": "The problem",
+      "text": [
+        "Make it easier to explore venue options and complete a multi-step booking selection."
+      ]
+    },
+    "project.venue-booking.solution": {
+      "title": "The approach",
+      "text": [
+        "Build browsing, date/time selection and cart review experience with pricing and availability checks."
+      ]
+    },
+    "project.venue-booking.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Discovery — Present event, dining and venue information.",
+        "Booking selection — Guide visitors through dates, times and ticket options.",
+        "Cart review — Connect selection and availability checking with checkout-facing views."
+      ]
+    },
+    "project.venue-booking.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.guided-development.overview": {
+      "title": "Guided personal development app",
+      "text": [
+        "A guided assessment experience with end-user journeys and a companion administration console."
+      ]
+    },
+    "project.guided-development.problem": {
+      "title": "The problem",
+      "text": [
+        "Support structured journeys for users and configurable content for administrators."
+      ]
+    },
+    "project.guided-development.solution": {
+      "title": "The approach",
+      "text": [
+        "Develop user-facing assessment and profile flows alongside administration of organizations, roles and content."
+      ]
+    },
+    "project.guided-development.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "User journeys — Support staged activities, assessments and profile interactions.",
+        "Administration — Configure content, organizations, user roles and site settings.",
+        "Voice interaction — Provide recording and returned-transcription interaction in supported activities."
+      ]
+    },
+    "project.guided-development.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    },
+    "project.document-ai.overview": {
+      "title": "Conversational document workspace",
+      "text": [
+        "A conversational workspace for organizing chats and interacting with document content."
+      ]
+    },
+    "project.document-ai.problem": {
+      "title": "The problem",
+      "text": [
+        "Help users manage conversations while working with extracted PDF content."
+      ]
+    },
+    "project.document-ai.solution": {
+      "title": "The approach",
+      "text": [
+        "Build chat organization, streaming response presentation, document extraction and shared conversation views."
+      ]
+    },
+    "project.document-ai.chapters": {
+      "title": "Engineering details",
+      "text": [
+        "Conversation interface — Organize, search and browse chats with persistent application state.",
+        "Document interaction — Extract PDF text and present streamed analysis responses.",
+        "Sharing and access — Build shareable conversation views and account-facing flows."
+      ]
+    },
+    "project.document-ai.demo": {
+      "title": "Demonstration",
+      "text": [
+        "Project media will be added after a cleared local demonstration is available."
+      ]
+    }
+  },
+  "skills": [
+    {
+      "id": "frontend",
+      "title": "Frontend engineering",
+      "description": "Responsive, maintainable product interfaces built around real workflows.",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS",
+        "Redux",
+        "TanStack Query"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend and data",
+      "description": "Reliable APIs and service boundaries with deliberate data modeling.",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "Python",
+        "REST APIs",
+        "GraphQL",
+        "PostgreSQL",
+        "MongoDB",
+        "TypeORM",
+        "Prisma"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Systems architecture",
+      "description": "Application design for complexity: tenancy, distributed services, and real-time features.",
+      "items": [
+        "Microservices",
+        "Multi-tenant SaaS",
+        "TCP",
+        "Redis",
+        "RabbitMQ",
+        "WebSockets"
+      ]
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud and delivery",
+      "description": "Containerized deployments, cloud infrastructure and repeatable release workflows.",
+      "items": [
+        "AWS EC2",
+        "ECS",
+        "Fargate",
+        "ECR",
+        "S3",
+        "Docker",
+        "Terraform",
+        "CI/CD"
+      ]
+    },
+    {
+      "id": "quality",
+      "title": "Engineering quality",
+      "description": "Treat reliability, performance, accessibility and testing as part of implementation.",
+      "items": [
+        "Playwright",
+        "Jest",
+        "Automated testing",
+        "Performance optimization",
+        "API contracts",
+        "Git"
+      ]
+    }
+  ],
+  "services": [
+    {
+      "id": "product",
+      "title": "Product engineering",
+      "body": "Turn a product idea or complex workflow into a responsive, maintainable web application. I work across frontend architecture, API integration and backend implementation.",
+      "deliverables": [
+        "Responsive user-facing applications",
+        "Administrative portals",
+        "Reusable components",
+        "Integration and tests"
+      ]
+    },
+    {
+      "id": "saas",
+      "title": "SaaS and system architecture",
+      "body": "Structure a platform around clear domain and service boundaries, with tenant-aware workflows, typed APIs and reliable data access.",
+      "deliverables": [
+        "Multi-tenant application design",
+        "Service architecture",
+        "API contracts",
+        "Relational data modeling"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": "Cloud deployment and integration",
+      "body": "Prepare and deploy applications using containers, AWS services, infrastructure configuration and repeatable delivery workflows.",
+      "deliverables": [
+        "Containerized local environments",
+        "CI/CD setup",
+        "AWS deployment configuration",
+        "Technical handoff"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "WeUno",
+      "role": "Senior Software Engineer",
+      "from": "2024-11",
+      "to": null,
+      "summary": "Build and maintain full-stack multi-tenant SaaS platforms. Work across application interfaces, backend service boundaries, APIs, tenant-aware data access, containerized AWS deployments and infrastructure configuration.",
+      "highlights": [
+        "React and Next.js product interfaces",
+        "NestJS microservices and tenant-aware data flows",
+        "AWS ECS, EC2, Fargate and ECR",
+        "Terraform and CI/CD workflows"
+      ]
+    },
+    {
+      "company": "Zenyst",
+      "role": "Frontend Engineer",
+      "from": "2024-02",
+      "to": "2024-11",
+      "summary": "Connected React interfaces to distributed backend services, designed and integrated REST and GraphQL data flows, and improved application responsiveness.",
+      "highlights": [
+        "Microservices integration",
+        "REST and GraphQL contracts",
+        "Responsive React applications"
+      ]
+    },
+    {
+      "company": "Internative Labs",
+      "role": "Software Developer, Next.js",
+      "from": "2022-02",
+      "to": "2024-02",
+      "summary": "Built full-stack Next.js applications with Node.js backend functionality, REST APIs, Prisma database integration and server/client rendering strategies.",
+      "highlights": [
+        "Next.js and Node.js",
+        "Prisma data access",
+        "Code splitting and lazy loading"
+      ]
+    },
+    {
+      "company": "Techigator",
+      "role": "Front-End Developer",
+      "from": "2021-02",
+      "to": "2022-02",
+      "summary": "Developed reusable, responsive website interfaces, improved cross-browser behavior and addressed page performance.",
+      "highlights": [
+        "HTML, CSS and JavaScript",
+        "Reusable UI",
+        "Responsive implementation"
+      ]
+    }
+  ],
+  "themes": {
+    "default": "graphite-sapphire",
+    "options": [
+      {
+        "id": "graphite-sapphire",
+        "label": "Graphite / Sapphire",
+        "background": "#10131C",
+        "surface": "#191F2C",
+        "text": "#E8EDF6",
+        "muted": "#A8B3C7",
+        "accent": "#7DA6FF",
+        "accentSecondary": "#CEAD78",
+        "onAccent": "#0C1422"
+      },
+      {
+        "id": "midnight-ice",
+        "label": "Midnight / Ice",
+        "background": "#0A1422",
+        "surface": "#122337",
+        "text": "#ECF6FC",
+        "muted": "#A5BDCF",
+        "accent": "#68D6E8",
+        "accentSecondary": "#BBCBDD",
+        "onAccent": "#081522"
+      },
+      {
+        "id": "charcoal-emerald",
+        "label": "Charcoal / Emerald",
+        "background": "#141B18",
+        "surface": "#1D2924",
+        "text": "#F3F1E8",
+        "muted": "#B1C4B9",
+        "accent": "#82D5AA",
+        "accentSecondary": "#D6BB90",
+        "onAccent": "#102219"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "creator-platform",
+      "name": "Private creator platform",
+      "stack": [
+        "Microservices",
+        "TCP",
+        "Distributed architecture"
+      ],
+      "status": "In development",
+      "shortDescription": "A distributed creator-platform architecture designed around identity and private communication.",
+      "problem": "Design a system that separates responsibilities across identity, content, engagement, search and storage rather than concentrating them in one application.",
+      "solution": "The documented design uses service boundaries, TCP communication and separate member and administrative interfaces. Security and privacy goals are under development; do not imply independent audit or verified production encryption.",
+      "chapters": [
+        {
+          "title": "Service boundaries",
+          "body": "Separate domain responsibilities and their communication contracts."
+        },
+        {
+          "title": "Two product surfaces",
+          "body": "Member experience and platform administration address distinct roles."
+        },
+        {
+          "title": "Privacy architecture",
+          "body": "Identity, communication and storage are architectural priorities. Cryptographic claims require validation."
+        }
+      ]
+    },
+    {
+      "id": "learning-saas",
+      "name": "Multi-tenant learning SaaS",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "TanStack Query",
+        "Redux",
+        "Ant Design"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "A multi-tenant learning and engagement platform with distinct administration and member experiences.",
+      "problem": "Support multiple branded portals without maintaining separate frontend codebases for each client.",
+      "solution": "Build a platform administration surface and a host-aware portal experience, with tenant-specific branding, domain configuration and permission-driven interfaces.",
+      "chapters": [
+        {
+          "title": "Tenant-aware interfaces",
+          "body": "Resolve portal context from the host and apply portal-specific theme and request context."
+        },
+        {
+          "title": "Platform administration",
+          "body": "Manage portal provisioning, domains, configuration, roles and permissions."
+        },
+        {
+          "title": "Member and admin workflows",
+          "body": "Support learning content, assessments, engagement and reporting across distinct roles."
+        }
+      ]
+    },
+    {
+      "id": "music-operations",
+      "name": "Rights and collaboration workspace",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Redux",
+        "GraphQL",
+        "Playwright",
+        "Jest"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "A music-operations application combining catalog, collaboration and rights workflows.",
+      "problem": "Help teams coordinate complex catalog records, creative projects and rights-related operations.",
+      "solution": "Deliver interconnected management screens, normalized ownership inputs, role-aware flows and a substantial automated test surface.",
+      "chapters": [
+        {
+          "title": "Structured catalog",
+          "body": "Organize works, creators, publishers and ownership relationships."
+        },
+        {
+          "title": "Project workflows",
+          "body": "Coordinate collaborators, deliverables, reviews and approvals."
+        },
+        {
+          "title": "Engineering quality",
+          "body": "The reviewed code includes automated test assets and role-specific browser test projects. Execution and coverage are not verified."
+        }
+      ]
+    },
+    {
+      "id": "simulation-frontend",
+      "name": "Interactive simulation client",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "TanStack Query",
+        "Socket.IO"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "A conversation-driven simulation interface with a streamed character and live transcript updates.",
+      "problem": "Create an interactive experience that combines structured scenarios with speech and an ongoing transcript.",
+      "solution": "Connect scenario-specific UI, voice capture, streamed media and authenticated WebSocket transcription events.",
+      "chapters": [
+        {
+          "title": "Scenario experiences",
+          "body": "Support multiple simulation types through a common interaction architecture."
+        },
+        {
+          "title": "Real-time transcription",
+          "body": "Capture audio chunks and present updates from an authenticated socket connection."
+        },
+        {
+          "title": "Interactive interface",
+          "body": "Coordinate video, controls and transcript state throughout an activity."
+        }
+      ]
+    },
+    {
+      "id": "assessment-platform",
+      "name": "Multi-role assessment platform",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "TanStack Query",
+        "Socket.IO",
+        "i18next",
+        "Chart.js"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "An assessment application with candidate, client administration and platform-level experiences.",
+      "problem": "Support assessment workflows and candidate intake at different administrative and user levels.",
+      "solution": "Implement distinct role-based views, multiple assessment types, live intake feedback and localized interfaces.",
+      "chapters": [
+        {
+          "title": "Assessment flows",
+          "body": "Build type-specific inputs, pagination, practice and reporting interfaces."
+        },
+        {
+          "title": "Candidate operations",
+          "body": "Manage candidate groups, project setup and intake with administrative tools."
+        },
+        {
+          "title": "Live updates",
+          "body": "Reflect import progress through authenticated socket events."
+        }
+      ]
+    },
+    {
+      "id": "template-designer",
+      "name": "Visual certificate designer",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "Zustand",
+        "dnd-kit",
+        "Ant Design"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "A visual template editor for positioning and configuring certificate fields.",
+      "problem": "Allow users to compose reusable certificate designs without editing static documents manually.",
+      "solution": "Use draggable canvas elements, editable attributes, paper controls, zoom and bounded keyboard positioning.",
+      "chapters": [
+        {
+          "title": "Interactive canvas",
+          "body": "Position and select fields with pointer or keyboard controls."
+        },
+        {
+          "title": "Reusable template data",
+          "body": "Manage configurable fields and visual properties."
+        },
+        {
+          "title": "Administrative workflows",
+          "body": "Provide surrounding client, template and settings screens."
+        }
+      ]
+    },
+    {
+      "id": "publishing-platform",
+      "name": "Creator publishing platform",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "TanStack Query",
+        "Zod",
+        "Socket.IO"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "A digital publishing and reading interface for serialized stories and paid content.",
+      "problem": "Give creators and readers distinct experiences for drafting, publishing, discovery and access.",
+      "solution": "Implement typed content structures, chapter ordering, publishing validation and checkout initiation.",
+      "chapters": [
+        {
+          "title": "Publishing workflow",
+          "body": "Compose chapters and multimedia content with structured validation."
+        },
+        {
+          "title": "Reader experience",
+          "body": "Navigate stories and gated content through dedicated reading interfaces."
+        },
+        {
+          "title": "Checkout integration",
+          "body": "Support subscriptions and single-purchase checkout initiation; do not claim payment settlement."
+        }
+      ]
+    },
+    {
+      "id": "venue-booking",
+      "name": "Events and reservation experience",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Redux",
+        "i18next"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "A visitor-facing experience for events, dining, venue discovery and reservations.",
+      "problem": "Make it easier to explore venue options and complete a multi-step booking selection.",
+      "solution": "Build browsing, date/time selection and cart review experience with pricing and availability checks.",
+      "chapters": [
+        {
+          "title": "Discovery",
+          "body": "Present event, dining and venue information."
+        },
+        {
+          "title": "Booking selection",
+          "body": "Guide visitors through dates, times and ticket options."
+        },
+        {
+          "title": "Cart review",
+          "body": "Connect selection and availability checking with checkout-facing views."
+        }
+      ]
+    },
+    {
+      "id": "guided-development",
+      "name": "Guided personal development app",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Redux",
+        "Ant Design",
+        "Formik"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "A guided assessment experience with end-user journeys and a companion administration console.",
+      "problem": "Support structured journeys for users and configurable content for administrators.",
+      "solution": "Develop user-facing assessment and profile flows alongside administration of organizations, roles and content.",
+      "chapters": [
+        {
+          "title": "User journeys",
+          "body": "Support staged activities, assessments and profile interactions."
+        },
+        {
+          "title": "Administration",
+          "body": "Configure content, organizations, user roles and site settings."
+        },
+        {
+          "title": "Voice interaction",
+          "body": "Provide recording and returned-transcription interaction in supported activities."
+        }
+      ]
+    },
+    {
+      "id": "document-ai",
+      "name": "Conversational document workspace",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Redux",
+        "React Router",
+        "Tailwind CSS",
+        "PDF.js"
+      ],
+      "status": "Professional project — review required",
+      "shortDescription": "A conversational workspace for organizing chats and interacting with document content.",
+      "problem": "Help users manage conversations while working with extracted PDF content.",
+      "solution": "Build chat organization, streaming response presentation, document extraction and shared conversation views.",
+      "chapters": [
+        {
+          "title": "Conversation interface",
+          "body": "Organize, search and browse chats with persistent application state."
+        },
+        {
+          "title": "Document interaction",
+          "body": "Extract PDF text and present streamed analysis responses."
+        },
+        {
+          "title": "Sharing and access",
+          "body": "Build shareable conversation views and account-facing flows."
+        }
+      ]
+    }
+  ]
+}

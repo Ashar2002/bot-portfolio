@@ -1,0 +1,11 @@
+---
+import { readFileSync } from 'node:fs'
+import { localize, routes } from '../reference'
+
+export function getStaticPaths() {
+  return routes().map(path => ({params:{ path: path || undefined }}))
+}
+const { path = '' } = Astro.params
+const document = localize(readFileSync(`snapshot/${path ? path+'/' : ''}index.html`, 'utf8'))
+---
+<Fragment set:html={document} />

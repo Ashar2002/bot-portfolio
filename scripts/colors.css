@@ -1,0 +1,15 @@
+html[data-palette] [data-local-theme],html[data-palette] [data-motion-text] .text-muted{color:var(--personal-accent)}
+html[data-palette] .bg-white{background-color:var(--color-canvas)}
+html[data-palette] .bg-ink.text-white{color:var(--color-canvas)}
+html[data-palette] header.fixed>[class*="bg-white"]{background-color:var(--color-wash);color:var(--color-ink);border-color:var(--color-rule)}
+html[data-palette] [data-metal]{color:#161615}
+html[data-palette] :is([data-carousel-next],[data-carousel-prev]):hover{background-color:var(--personal-accent);color:var(--color-canvas)}
+@media(prefers-reduced-motion:no-preference){
+ @property --color-canvas{syntax:"<color>";inherits:true;initial-value:white}
+ @property --color-wash{syntax:"<color>";inherits:true;initial-value:#f5f5f2}
+ @property --color-ink{syntax:"<color>";inherits:true;initial-value:#161615}
+ @property --color-muted{syntax:"<color>";inherits:true;initial-value:#8a8a85}
+ @property --color-chip{syntax:"<color>";inherits:true;initial-value:#efefeb}
+ @property --color-rule{syntax:"<color>";inherits:true;initial-value:#ebebe7}
+ html{transition:--color-canvas .28s,--color-ink .28s,--color-wash .28s,--color-muted .28s,--color-chip .28s,--color-rule .28s}
+}

@@ -1,0 +1,35 @@
+{
+  "name": "bot-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "personalize": "node scripts/personalize.mjs",
+    "preview:ashar": "node scripts/preview-ashar.mjs",
+    "dev": "npm run build && npm run preview",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1 --port 4321",
+    "check": "astro check",
+    "test": "node --test tests/*.test.mjs",
+    "lint": "eslint src scripts tests",
+    "browser": "node tests/browser.mjs",
+    "test:media": "node tests/media.mjs",
+    "inventory": "node scripts/inventory.mjs",
+    "test:intro": "node tests/intro.mjs"
+  },
+  "dependencies": {
+    "astro": "^7.3.8"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.10",
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@types/node": "^26.6.5",
+    "acorn": "^8.19.2",
+    "eslint": "^10.17.0",
+    "parse5": "^8.1.1",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.78.0"
+  }
+}
