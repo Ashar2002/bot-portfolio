@@ -1,0 +1,27 @@
+{
+  "bio": [
+    "Meet Ashar Rashid, a senior software engineer in Karachi.",
+    "He builds React interfaces and the APIs behind them.",
+    "At WeUno, he builds apps that keep each team’s data separate."
+  ],
+  "handoff": "Go ahead and read Ashar’s résumé. I’d read it to you, but my coffee’s getting cold.",
+  "skills": {
+    "React": "Nbf2f87746fad",
+    "Next.js": "N240f35b067db",
+    "Node.js": "N704afbc29c37",
+    "NestJS": "N8f9db156ee19",
+    "PostgreSQL": "N1db1e3772ab5",
+    "Prisma": "Nbc155bf6ea22",
+    "Redis": "Nec4d3737393d",
+    "RabbitMQ": "N9ba66e28caf7",
+    "Playwright": "N4dd4e0588b7a",
+    "Jest": "N5ca24f70b4e7"
+  },
+  "jobs": {
+    "WeUno": "At WeUno, Ashar builds software that keeps each organization’s data separate.",
+    "Zenyst": "At Zenyst, Ashar connected React screens to backend services.",
+    "Internative Labs": "At Internative Labs, Ashar built apps with Next.js and Prisma.",
+    "Techigator": "At Techigator, Ashar made websites work across browsers and screen sizes."
+  },
+  "documentAI": "Ashar built a PDF reader that lets you ask questions about the document."
+}

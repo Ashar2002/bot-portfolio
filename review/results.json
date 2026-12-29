@@ -1,0 +1,179 @@
+{
+  "measurements": {
+    "estimated": 269,
+    "inventory": 29,
+    "search estimate": 176,
+    "browser": 524,
+    "URL": 36
+  },
+  "results": {
+    "check width": 252,
+    "within lines": 728,
+    "extra line": 18,
+    "not rendered": 36
+  },
+  "items": {
+    "dialogue": 85,
+    "metadata": 88,
+    "rights hold": 58,
+    "link": 18,
+    "copy": 222,
+    "terminal": 8,
+    "counter": 4,
+    "form hold": 4,
+    "case review": 30
+  },
+  "layoutChecks": 44,
+  "errors": [],
+  "contrast": {
+    "graphite-sapphire": {
+      "text/background": 15.79,
+      "muted/surface": 7.8,
+      "accent/surface": 6.89,
+      "accentSecondary/surface": 7.75,
+      "onAccent/accent": 7.7
+    },
+    "midnight-ice": {
+      "text/background": 16.86,
+      "muted/surface": 8.16,
+      "accent/surface": 9.36,
+      "accentSecondary/surface": 9.61,
+      "onAccent/accent": 10.85
+    },
+    "charcoal-emerald": {
+      "text/background": 15.47,
+      "muted/surface": 8.22,
+      "accent/surface": 8.64,
+      "accentSecondary/surface": 8.15,
+      "onAccent/accent": 9.52
+    }
+  },
+  "flags": [
+    [
+      "Nbf2f87746fad",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "N240f35b067db",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "N704afbc29c37",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "N8f9db156ee19",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "N1db1e3772ab5",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "Nbc155bf6ea22",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "Nec4d3737393d",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "N9ba66e28caf7",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "N4dd4e0588b7a",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "N5ca24f70b4e7",
+      "Guide · Dial logo change",
+      210,
+      1,
+      2
+    ],
+    [
+      "N8445a119e745",
+      "Guide · Intro greeting",
+      210,
+      2,
+      3
+    ],
+    [
+      "N57152af1b425",
+      "Guide · Seat enter",
+      210,
+      9,
+      10
+    ],
+    [
+      "T2405129d12e7",
+      "SEO · title",
+      340,
+      1,
+      2
+    ],
+    [
+      "N240f35b067db",
+      "Guide · Dial logo change",
+      285,
+      1,
+      2
+    ],
+    [
+      "N704afbc29c37",
+      "Guide · Dial logo change",
+      285,
+      1,
+      2
+    ],
+    [
+      "N1db1e3772ab5",
+      "Guide · Dial logo change",
+      285,
+      1,
+      2
+    ],
+    [
+      "N9ba66e28caf7",
+      "Guide · Dial logo change",
+      285,
+      1,
+      2
+    ],
+    [
+      "N4dd4e0588b7a",
+      "Guide · Dial logo change",
+      285,
+      1,
+      2
+    ]
+  ]
+}

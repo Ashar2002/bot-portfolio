@@ -1,0 +1,391 @@
+{
+  "name": "Ashar Rashid",
+  "title": "Senior Software Engineer",
+  "greeting": "Hi, I’m Ashar.",
+  "headline": "I build web apps.",
+  "location": "Karachi, Pakistan",
+  "experience": "5+ years",
+  "intro": "Senior Software Engineer in Karachi, Pakistan.",
+  "summary": "I build React interfaces and the APIs behind them, from the first form to the production handoff.",
+  "bio": [
+    "I’m Ashar Rashid, a Senior Software Engineer based in Karachi.",
+    "I started with responsive websites. Now I build SaaS products where each organization has its own users, data and permissions.",
+    "At WeUno, I work across the stack. I might start with a screen in React, follow a request through a NestJS service and check which records the tenant can access in PostgreSQL.",
+    "I’m open to remote roles and selected consulting projects."
+  ],
+  "education": "BS in Computer Science · Bahria University · 2020–2024",
+  "contact": {
+    "heading": "Let’s talk software.",
+    "summary": "Hiring an engineer or planning a web product? Tell me what you’re working on.",
+    "prompt": "What do you need?",
+    "topics": [
+      "Web application",
+      "Consulting",
+      "Hiring",
+      "Other"
+    ],
+    "note": "Local preview only. This form doesn’t send messages.",
+    "linkLabel": "Find me on LinkedIn",
+    "linkedin": "https://www.linkedin.com/in/ashar-rashid/",
+    "email": null,
+    "phone": null,
+    "resume": null,
+    "github": null
+  },
+  "terminal": {
+    "user": "ashar@rashid ~ zsh",
+    "command": "open portfolio",
+    "package": "ashar-rashid / portfolio",
+    "role": "engineer",
+    "companies": "WeUno · Zenyst · Internative Labs",
+    "projects": "Learning · Rights · Simulation",
+    "skills": "React · TypeScript · NestJS",
+    "availability": "open to remote roles"
+  },
+  "jobs": [
+    {
+      "company": "WeUno",
+      "role": "Senior Software Engineer",
+      "from": "2024-11",
+      "to": null,
+      "summary": "I build tenant-aware SaaS features in React and NestJS. I design service boundaries, work on PostgreSQL data access and prepare builds for the DevOps team."
+    },
+    {
+      "company": "Zenyst",
+      "role": "Frontend Engineer",
+      "from": "2024-02",
+      "to": "2024-11",
+      "summary": "I connected React screens to REST and GraphQL services. I worked with backend engineers on API contracts and traced slow requests through the application."
+    },
+    {
+      "company": "Internative Labs",
+      "role": "Software Developer, Next.js",
+      "from": "2022-02",
+      "to": "2024-02",
+      "summary": "I built Next.js pages and Node.js API routes, used Prisma for database access and chose when to fetch data on the server or in the browser."
+    },
+    {
+      "company": "Techigator",
+      "role": "Front-End Developer",
+      "from": "2021-02",
+      "to": "2022-02",
+      "summary": "I built reusable layouts with HTML, CSS and JavaScript, fixed cross-browser issues and improved page loading on smaller screens."
+    }
+  ],
+  "skills": [
+    {
+      "name": "Frontend",
+      "summary": "I build responsive interfaces and manage data as users move between screens.",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "Redux",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "name": "Backend and APIs",
+      "summary": "I connect user actions to services with explicit request and response formats.",
+      "items": [
+        "Node.js",
+        "NestJS",
+        "Python",
+        "REST",
+        "GraphQL"
+      ]
+    },
+    {
+      "name": "Data access",
+      "summary": "I model records and scope queries to the organization making the request.",
+      "items": [
+        "PostgreSQL",
+        "Prisma",
+        "TypeORM",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Service design",
+      "summary": "I decide which service owns a task and how it passes work to the next one.",
+      "items": [
+        "Microservices",
+        "Redis",
+        "RabbitMQ",
+        "TCP"
+      ]
+    },
+    {
+      "name": "Testing and delivery",
+      "summary": "I check key flows, prepare builds and document configuration for release.",
+      "items": [
+        "Git",
+        "Playwright",
+        "Jest",
+        "API contracts"
+      ]
+    }
+  ],
+  "dial": [
+    "React",
+    "Next.js",
+    "Node.js",
+    "NestJS",
+    "Python",
+    "Redis",
+    "TS",
+    "PostgreSQL",
+    "Git",
+    "Prisma"
+  ],
+  "services": [
+    {
+      "name": "Web applications",
+      "summary": "I turn a product workflow into a responsive web application, from the first screen to the API behind it."
+    },
+    {
+      "name": "SaaS architecture",
+      "summary": "I map how organizations share a product and where their users, settings and data need to stay separate."
+    },
+    {
+      "name": "API integration",
+      "summary": "I connect interfaces to REST or GraphQL services and work through loading, error and retry states."
+    },
+    {
+      "name": "Frontend systems",
+      "summary": "I build reusable React components for forms, dashboards and multi-step workflows."
+    },
+    {
+      "name": "Performance",
+      "summary": "I trace slow screens from the browser to the API and look for unnecessary requests and code."
+    },
+    {
+      "name": "Release preparation",
+      "summary": "I prepare builds, check environment settings and document the handoff to the deployment team."
+    }
+  ],
+  "projects": [
+    {
+      "slot": "walkie",
+      "id": "learning-saas",
+      "name": "Learning portals",
+      "short": "Learning",
+      "summary": "One platform serves learning portals under separate domains.",
+      "problem": "A separate codebase for each organization would make routine changes hard to maintain.",
+      "approach": "The portal reads the host name to choose the organization, its branding and the context for requests.",
+      "workflow": "Administrators set up domains and roles. Members see the learning activities and assessments available to them.",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "TanStack Query",
+        "Redux",
+        "Ant Design"
+      ],
+      "status": "Draft",
+      "review": "Server-side isolation needs separate evidence.",
+      "approved": false,
+      "card": "One platform, many portals."
+    },
+    {
+      "slot": "gaia",
+      "id": "music-operations",
+      "name": "Music rights workspace",
+      "short": "Rights",
+      "summary": "A catalog connects works, contributors and ownership records.",
+      "problem": "A change to one work can affect several writers, publishers and reviews.",
+      "approach": "The editor gives ownership entries a consistent format and connects each work to the people involved.",
+      "workflow": "Teams can follow a deliverable from assignment through review and approval.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Redux",
+        "GraphQL",
+        "Playwright",
+        "Jest"
+      ],
+      "status": "Draft",
+      "review": "Test coverage and results remain unverified.",
+      "approved": false,
+      "card": "Track rights and credits."
+    },
+    {
+      "slot": "b150",
+      "id": "simulation-frontend",
+      "name": "Live simulation",
+      "short": "Voice",
+      "summary": "A conversation screen pairs voice input with a live transcript.",
+      "problem": "The participant needs to follow the scenario while audio, video and text arrive at different times.",
+      "approach": "The browser captures audio in chunks and listens for transcript updates over an authenticated socket.",
+      "workflow": "Shared controls coordinate playback and the transcript across scenarios.",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "TanStack Query",
+        "Socket.IO"
+      ],
+      "status": "Draft",
+      "review": "Client only. Server speech processing is unverified.",
+      "approved": false,
+      "card": "Live speech and transcripts."
+    },
+    {
+      "slot": "openats",
+      "id": "assessment-platform",
+      "name": "Assessment portal",
+      "short": "Assessments",
+      "summary": "Candidates take assessments while staff manage groups and imports.",
+      "problem": "A candidate filling out a test and an administrator importing a group need different controls.",
+      "approach": "Each assessment type has its own inputs. The interface separates practice, assessment and reporting views.",
+      "workflow": "During intake, socket events update import progress so staff can follow a batch without reloading.",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "TanStack Query",
+        "Socket.IO",
+        "i18next",
+        "Chart.js"
+      ],
+      "status": "Draft",
+      "review": "Server enforcement is outside this account.",
+      "approved": false,
+      "card": "Manage tests and intake."
+    },
+    {
+      "slot": "transistor",
+      "id": "creator-platform",
+      "name": "Creator platform",
+      "short": "Creators",
+      "summary": "A platform in development separates member and admin workflows.",
+      "problem": "Identity, content and storage have different responsibilities and need clear interfaces.",
+      "approach": "The proposed design assigns responsibilities to separate services and defines how they exchange data over TCP.",
+      "workflow": "Member screens focus on private conversations. Administrative tasks have a separate interface.",
+      "stack": [
+        "Microservices",
+        "TCP",
+        "Distributed architecture"
+      ],
+      "status": "In development",
+      "review": "Security properties and production operation remain unverified.",
+      "approved": false,
+      "card": "Separate views for members and staff."
+    },
+    {
+      "slot": "camcorder",
+      "id": "template-designer",
+      "name": "Certificate editor",
+      "short": "Templates",
+      "summary": "An editor lets teams reuse designs by moving fields on a page.",
+      "problem": "Teams need to position names and other fields precisely without rebuilding each certificate.",
+      "approach": "Users select fields on a canvas and move them with a pointer or keyboard. Position limits keep fields on the page.",
+      "workflow": "Zoom and paper settings let the editor check the layout while changing individual field properties.",
+      "stack": [
+        "React",
+        "Vite",
+        "TypeScript",
+        "Zustand",
+        "dnd-kit",
+        "Ant Design"
+      ],
+      "status": "Draft",
+      "review": "Export and issuance remain unverified.",
+      "approved": false,
+      "card": "Place fields on a certificate."
+    },
+    {
+      "slot": "clicker",
+      "id": "publishing-platform",
+      "name": "Story publishing",
+      "short": "Publishing",
+      "summary": "Authors arrange chapters and readers browse published stories.",
+      "problem": "Authors need an ordered draft. Readers need to find the next chapter and understand access limits.",
+      "approach": "The editor validates structured content and chapter order before publication. A separate reader displays the story.",
+      "workflow": "When access is restricted, readers can start a subscription or a single purchase.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "TanStack Query",
+        "Zod",
+        "Socket.IO"
+      ],
+      "status": "Draft",
+      "review": "Payment settlement remains unverified.",
+      "approved": false,
+      "card": "Draft and publish chapters."
+    },
+    {
+      "slot": "titan",
+      "id": "venue-booking",
+      "name": "Venue booking",
+      "short": "Venues",
+      "summary": "Pick a venue and review the price.",
+      "problem": "A visitor can pick a venue before knowing which times are available or what the visit will cost.",
+      "approach": "The browsing flow connects event and dining information to date and time selection.",
+      "workflow": "The review step shows the selected options and checks price and availability before the visitor proceeds.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Redux",
+        "i18next"
+      ],
+      "status": "Draft",
+      "review": "Completed reservations are unverified.",
+      "approved": false,
+      "card": "Choose a venue and time."
+    },
+    {
+      "slot": "zine",
+      "id": "guided-development",
+      "name": "Guided activities",
+      "short": "Activities",
+      "summary": "A guided program connects assessments with recorded responses.",
+      "problem": "Participants need a sequence of activities while staff manage programs and access.",
+      "approach": "The participant view groups activities, assessments and profile steps. Staff configure roles and content separately.",
+      "workflow": "For supported tasks, participants can record a response and read the transcript returned to the interface.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Redux",
+        "Ant Design",
+        "Formik"
+      ],
+      "status": "Draft",
+      "review": "Only the recording and transcript interface is evidenced.",
+      "approved": false,
+      "card": "Record an answer to a prompt."
+    },
+    {
+      "slot": "open-tributary",
+      "id": "document-ai",
+      "name": "PDF workspace",
+      "short": "Documents",
+      "summary": "Readers work with PDF text and revisit saved conversations.",
+      "problem": "It is easy to lose a question when moving between a document and several conversations.",
+      "approach": "The client extracts text with PDF.js and displays responses as they arrive. Conversation state stays available while the user browses.",
+      "workflow": "Search and shared views help people return to a discussion without scrolling through every chat.",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Redux",
+        "React Router",
+        "Tailwind CSS",
+        "PDF.js"
+      ],
+      "status": "Draft",
+      "review": "No claims about model accuracy.",
+      "approved": false,
+      "card": "Ask questions about a PDF."
+    }
+  ],
+  "reserved": {
+    "slot": "home-security",
+    "name": "Next project",
+    "summary": "Details pending approval."
+  }
+}

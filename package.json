@@ -14,6 +14,7 @@
     "lint": "eslint src scripts tests",
     "browser": "node tests/browser.mjs",
     "test:media": "node tests/media.mjs",
+    "test:guide": "node tests/guide.mjs",
     "inventory": "node scripts/inventory.mjs",
     "test:intro": "node tests/intro.mjs"
   },
