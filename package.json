@@ -8,6 +8,8 @@
     "preview:ashar": "node scripts/preview-ashar.mjs",
     "dev": "npm run build && npm run preview",
     "build": "node baseline/restore.mjs && astro build",
+    "build:deploy": "npm run build && node scripts/personalize.mjs --deploy",
+    "stage:voice": "node scripts/stage-voice.mjs",
     "preview": "astro preview --host 127.0.0.1 --port 4321",
     "check": "astro check",
     "test": "node --test tests/*.test.mjs",

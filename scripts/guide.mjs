@@ -164,22 +164,31 @@ export function writeGuide(out) {
   const variants = [...modules].map(([url,variant]) => [variant,localize(read('dist'+url),url===buddyURL)])
   const dir = out+'guide/'
   mkdirSync(dir,{recursive:true})
-  const recordings = existsSync('private/guide/manifest.json') ? json('private/guide/manifest.json') : {}
+  const deploymentAssets = 'deployment-assets/guide/'
+  const recordingManifest = existsSync(deploymentAssets+'manifest.json')
+    ? deploymentAssets+'manifest.json'
+    : 'private/guide/manifest.json'
+  const recordings = existsSync(recordingManifest) ? json(recordingManifest) : {}
   const takes = {}
   let missing = 0
   for (const line of [...Object.values(dialogue),...Object.values(guide.jobs),guide.documentAI]) {
     const hash = createHash('sha256').update(line).digest('hex').slice(0,16)
     const cache = 'private/guide/'+hash+'.wav.json'
-    const take = existsSync(cache) ? json(cache) : recordings[line]
+    const take = !process.argv.includes('--deploy') && existsSync(cache) ? json(cache) : recordings[line]
     if (!take) { missing++; continue }
     if (take.words.length!==line.split(' ').length || !/^\/guide\/[a-f0-9]{16}\.wav$/.test(take.src))
       throw Error('Render the local voice for: '+line)
     takes[line]=take
-    copyFileSync('private'+take.src,out+take.src)
+    const audio = [deploymentAssets+take.src.slice('/guide/'.length),'private'+take.src].find(existsSync)
+    if (!audio) throw Error('Missing guide audio asset '+take.src)
+    copyFileSync(audio,out+take.src)
   }
+  if (missing && process.argv.includes('--deploy')) throw Error(missing+' missing recordings. Render and stage Buddy before deploying.')
   if (missing) console.warn(missing+' guide lines have captions only. Run scripts/render-guide.py for speech.')
   writeFileSync(dir+'manifest.json',JSON.stringify(takes))
-  copyFileSync('private/Ashar-Rashid-Resume.pdf',dir+'Ashar-Rashid-Resume.pdf')
+  const resume = [deploymentAssets+'Ashar-Rashid-Resume.pdf','private/Ashar-Rashid-Resume.pdf'].find(existsSync)
+  if (!resume) throw Error('Missing Ashar Rashid resume PDF')
+  copyFileSync(resume,dir+'Ashar-Rashid-Resume.pdf')
   copyFileSync('scripts/guide-events.js',dir+'events.js')
   const svg = (width,height,inner) => '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 '+width+' '+height+'">'+inner+'</svg>'
   writeFileSync(dir+'resume.svg',svg(64,64,'<rect width="64" height="64" fill="#eef0f3"/><path d="M17 11h22l8 8v34H17z" fill="white" stroke="#191919"/><path d="M39 11v9h8M23 37h18m-18 5h14m-14 5h9" fill="none" stroke="#191919"/><text x="23" y="31" font-family="Arial" font-weight="bold" font-size="11">AR</text>'))

@@ -13,6 +13,7 @@ artifacts/
 snapshot/
 personal/
 .local-public/
+.tmp-appdata/
 
 private/
 study/

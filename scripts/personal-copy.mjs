@@ -1,5 +1,6 @@
 import {readFileSync} from 'node:fs'
-export const data=JSON.parse(readFileSync('private/portfolio.json','utf8'))
+import {argv} from 'node:process'
+export const data=JSON.parse(readFileSync(argv.includes('--deploy')?'baseline/portfolio.json':'private/portfolio.json','utf8'))
 const {profile:p,sections,experience:jobs,skills,services}=data
 const slots={
  walkie:'learning-saas',gaia:'music-operations',b150:'simulation-frontend',

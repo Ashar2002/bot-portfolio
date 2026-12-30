@@ -109,6 +109,7 @@ function convert(route,html){
  ;['/work/#work','/about/#speaking','/about/#about'].forEach((url,i)=>routeLink(menu+2+i,url))
  for(const el of elements){
  if(attr(el,'href')?.includes('linkedin.com'))put(el,'href',profile.linkedin)
+ if(attr(el,'href')==='https://github.com/adamperlis')put(el,'href',profile.github || 'https://github.com/Ashar2002')
  if(attr(el,'data-cmd'))put(el,'data-cmd',command)
  for(const key of ['aria-label','title','alt']){
  const v=attr(el,key)

@@ -5,7 +5,7 @@ import { guide,dialogue } from '../scripts/personal-copy.mjs'
 import { routes } from '../src/reference.ts'
 import { parse } from 'parse5'
 
-const baseURL = 'http://127.0.0.1:4322'
+const baseURL = process.env.PORTFOLIO_URL || 'http://127.0.0.1:4322'
 const manifest = await (await fetch(baseURL+'/guide/manifest.json')).json()
 const intro = dialogue.N8445a119e745
 const reading = [...guide.bio,guide.handoff].join(' ')
@@ -124,7 +124,7 @@ async function home() {
   const url=await card.getAttribute('href')
   const response=await page.request.get(url)
   assert.equal(response.headers()['content-type'].split(';')[0],'application/pdf')
-  assert.deepEqual(await response.body(),readFileSync('private/Ashar-Rashid-Resume.pdf'))
+  assert.deepEqual(await response.body(),readFileSync('deployment-assets/guide/Ashar-Rashid-Resume.pdf'))
   const [popup]=await Promise.all([page.waitForEvent('popup'),card.click()])
   await popup.waitForURL(baseURL+url)
   await popup.close()
