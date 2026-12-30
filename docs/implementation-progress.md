@@ -1,4 +1,12 @@
-# Local portfolio
+# Portfolio
+
+## Production
+
+- [x] Build all 22 routes from tracked inputs, including 90 timed recordings and the public résumé.
+- [x] Link the GitHub development branch to Vercel production and verify the GitHub commit status.
+- [x] Document [deployment](vercel-deployment.md), [voice generation](voiceovers.md) and [personalization](personalize-your-portfolio.md).
+
+## Earlier local work
 
 - [x] Keep the captured source immutable. Restore the original local preview with media placeholders and intro scroll fix on port 4321.
 - [x] Verify 22 routes, seven embedded experiments, 85 recordings and the blank-intro regression. Keep the previous redesign under private/redesign.
