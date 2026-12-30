@@ -166,6 +166,10 @@ for(const path of routes()){
 cpSync(base,out,{recursive:true,filter:path=>!pages.has(path.replaceAll('\\','/').replace(/^dist\//,''))})
 writeGuide(out)
 for(const [key,html] of pages)writeFileSync(out+key,html)
+const commit=process.env.VERCEL_GIT_COMMIT_SHA
+if(process.argv.includes('--deploy') && /^[0-9a-f]{40}$/.test(commit??'')){
+ writeFileSync(out+'version.json',JSON.stringify({commit})+'\n')
+}
 const colors=themes.options.map(t=>'html[data-palette="'+t.id+'"]{--color-canvas:'+t.background+';--color-wash:'+t.surface+';--color-chip:'+t.surface+';--color-ink:'+t.text+';--color-muted:'+t.muted+';--color-faint:'+t.muted+';--color-rule:color-mix(in srgb,'+t.muted+' 22%,transparent);--color-glass:'+t.accent+';--color-sun:'+t.accentSecondary+';--color-lilac:'+t.surface+';--color-lilac-ink:'+t.accent+';--personal-accent:'+t.accent+'}').join('\n')
 writeFileSync(out+'colors.css',colors+'\n'+readFileSync('scripts/colors.css','utf8'))
 writeFileSync(out+'colors.js',readFileSync('scripts/colors.js','utf8').replace('/* PALETTES */[]',JSON.stringify(themes.options.map(t=>[t.id,t.label.split(' / ')[0]]))))

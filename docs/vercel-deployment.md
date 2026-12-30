@@ -13,7 +13,7 @@ git push origin development
 ```
 
 4. Open [development commits](https://github.com/Ashar2002/bot-portfolio/commits/development/). Click the status beside your commit and follow **Vercel → Details** for build logs. Match its SHA to the [Production deployment](https://vercel.com/ashar2002s-projects/ashar-dev/deployments).
-5. After success, open [the live portfolio](https://ashar-dev-two.vercel.app/) and check [the PDF](https://ashar-dev-two.vercel.app/guide/Ashar-Rashid-Resume.pdf). If a build fails, fix the logged error and push a new commit. The previous successful deployment stays live.
+5. After success, compare [the live commit](https://ashar-dev-two.vercel.app/version.json) with `git rev-parse HEAD`, then open [the portfolio](https://ashar-dev-two.vercel.app/) and check [the PDF](https://ashar-dev-two.vercel.app/guide/Ashar-Rashid-Resume.pdf). Vercel Git builds supply the commit SHA. If a build fails, fix the logged error and push a new commit. The previous successful deployment stays live.
 
 ## Set up a new project
 
